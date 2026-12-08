@@ -2,6 +2,7 @@
   <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
     <type fullname="EnemyDetectFallGround" preserve="all" />
     <type fullname="EnemyScript" preserve="all" />
+    <type fullname="FlickerLight" preserve="all" />
     <type fullname="LevelScript" preserve="all" />
     <type fullname="RagdollHelper" preserve="all" />
     <type fullname="LevelData" preserve="nothing" serialized="true" />
@@ -51,5 +52,8 @@
     <type fullname="UnityEngine.MeshCollider" preserve="all" />
     <type fullname="UnityEngine.Rigidbody" preserve="all" />
     <type fullname="UnityEngine.SphereCollider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.VideoModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Video.VideoPlayer" preserve="all" />
   </assembly>
 </linker>
